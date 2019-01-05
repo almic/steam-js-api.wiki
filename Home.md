@@ -1,0 +1,26 @@
+Check out the supported interfaces by clicking the links below or on the side bar.
+
+## Supported Interfaces
+#### IPlayerService
+* [GetRecentlyPlayedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetRecentlyPlayedGames)
+* [GetOwnedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetOwnedGames)
+
+## FAQ
+
+### Unsupported Interfaces?
+> If there's something you can't find, then it likely isn't officially supported yet. But I have the solution! Just follow this simple example and you can still quickly access the interface.
+> 
+> ```javascript
+> api.request('ISteamNews/GetNewsForApp/v2', {appid: '730'}, res => {
+>     if (res.error) {
+>         console.error(res.error)
+>         console.error(`Data: ${res.data}`)
+>         return
+>     }
+> 
+>     items = res.data.newsitems
+> })
+> ```
+
+### Extra Files/ Scripts?
+> For the real attentive people, this repository has some scripts I wrote myself to streamline some development tasks. Obviously, these aren't included in the installed NPM package. Feel free to use them if you want, they come under the exact same license as everything else.
