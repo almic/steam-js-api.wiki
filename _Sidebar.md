@@ -1,4 +1,6 @@
 ## [Home](Home)
+### [Supported Interfaces](Home#Supported-Interfaces)
+### [FAQ](Home#FAQ)
 ## [IPlayerService](IPlayerServices)
 ### [GetRecentlyPlayedGames](IPlayerServices#GetRecentlyPlayedGames)
 ### [GetOwnedGames](IPlayerServices#GetOwnedGames)
