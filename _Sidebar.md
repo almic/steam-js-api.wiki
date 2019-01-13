@@ -4,3 +4,5 @@
 ## [IPlayerService](IPlayerServices)
 ### [GetRecentlyPlayedGames](IPlayerServices#GetRecentlyPlayedGames)
 ### [GetOwnedGames](IPlayerServices#GetOwnedGames)
+### [GetSteamLevel](IPlayerServices#GetSteamLevel)
+### [GetBadges](IPlayerServices#GetBadges)
