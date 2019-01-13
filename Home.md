@@ -4,6 +4,8 @@ Check out the supported interfaces by clicking the links below or on the side ba
 #### IPlayerService
 * [GetRecentlyPlayedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetRecentlyPlayedGames)
 * [GetOwnedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetOwnedGames)
+* [GetSteamLevel](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetSteamLevel)
+* [GetBadges](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetBadges)
 
 ## FAQ
 
