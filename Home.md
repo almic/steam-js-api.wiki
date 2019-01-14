@@ -6,6 +6,11 @@ Check out the supported interfaces by clicking the links below or on the side ba
 * [GetOwnedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetOwnedGames)
 * [GetSteamLevel](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetSteamLevel)
 * [GetBadges](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetBadges)
+* [GetCommunityBadgeProgress](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetCommunityBadgeProgress)
+
+#### ISteamUser
+* [GetFriendList](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetFriendList)
+* [GetPlayerBans](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetPlayerBans)
 
 ## FAQ
 
