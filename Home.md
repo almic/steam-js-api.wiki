@@ -2,15 +2,21 @@ Check out the supported interfaces by clicking the links below or on the side ba
 
 ## Supported Interfaces
 #### IPlayerService
-* [GetRecentlyPlayedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetRecentlyPlayedGames)
-* [GetOwnedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetOwnedGames)
-* [GetSteamLevel](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetSteamLevel)
 * [GetBadges](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetBadges)
 * [GetCommunityBadgeProgress](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetCommunityBadgeProgress)
+* [GetOwnedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetOwnedGames)
+* [GetRecentlyPlayedGames](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetRecentlyPlayedGames)
+* [GetSteamLevel](https://github.com/almic/steam-js-api/wiki/IPlayerServices#GetSteamLevel)
 
 #### ISteamUser
 * [GetFriendList](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetFriendList)
 * [GetPlayerBans](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetPlayerBans)
+* [GetPlayerSummaries](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetPlayerSummaries)
+* [GetUserGroupList](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetUserGroupList)
+* [ResolveVanityURL](https://github.com/almic/steam-js-api/wiki/ISteamUser#ResolveVanityURL)
+
+#### Special
+* [GetGroupInfo](https://github.com/almic/steam-js-api/wiki/Special#GetGroupInfo)
 
 ## FAQ
 
