@@ -14,7 +14,7 @@
 **[> GetUserGroupList](ISteamUser#GetUserGroupList)**  
 **[> ResolveVanityURL](ISteamUser#ResolveVanityURL)**  
 ## [ISteamUserStats](ISteamUserStats)
-**[> GetGlobalAchievementPercentagesForApp](ISteamUserStats#GetGlobalAchievementPercentagesForApp)**  
+**[> GetGlobalAchievement...](ISteamUserStats#GetGlobalAchievementPercentagesForApp)**  
 **[> GetNumberOfCurrentPlayers](ISteamUserStats#GetNumberOfCurrentPlayers)**  
 **[> GetPlayerAchievements](ISteamUserStats#GetPlayerAchievements)**  
 **[> GetSchemaForGame](ISteamUserStats#GetSchemaForGame)**  
