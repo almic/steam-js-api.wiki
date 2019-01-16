@@ -13,5 +13,10 @@
 **[> GetPlayerSummaries](ISteamUser#GetPlayerSummaries)**  
 **[> GetUserGroupList](ISteamUser#GetUserGroupList)**  
 **[> ResolveVanityURL](ISteamUser#ResolveVanityURL)**  
+## [ISteamUserStats](ISteamUserStats)
+**[> GetGlobalAchievementPercentagesForApp](ISteamUserStats#GetGlobalAchievementPercentagesForApp)**  
+**[> GetNumberOfCurrentPlayers](ISteamUserStats#GetNumberOfCurrentPlayers)**  
+**[> GetPlayerAchievements](ISteamUserStats#GetPlayerAchievements)**  
+**[> GetSchemaForGame](ISteamUserStats#GetSchemaForGame)**  
 ## [Special](Special)
 **[> GetGroupInfo](Special#GetGroupInfo)**  
