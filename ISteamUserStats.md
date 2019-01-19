@@ -10,6 +10,7 @@ Game statistics related APIs; achievements, scores, stats, etc.
 | [GetNumberOfCurrentPlayers](#GetNumberOfCurrentPlayers) | The current number of online players for a specific game. |
 | [GetPlayerAchievements](#GetPlayerAchievements) | Get game achievement completion stats for a player. |
 | [GetSchemaForGame](#GetSchemaForGame) | Retrieve detailed information about the stats and achievements for a game. |
+| [GetUserStatsForGame](#GetUserStatsForGame) | Get game stats for a user. |
 
 <br />
 
@@ -33,7 +34,6 @@ The percentage of app owners with the specific achievements. Not a substitute fo
 
 > **Object `achievements`**  
 > Achievement percentages listed by API name. You should ignore any achievements with a 0% unlock rate, read above about "ghost" achievements.  
->  
 
 ### Example
 
@@ -83,7 +83,6 @@ The current number of online players for a specific game.
 
 > **Integer `players`**  
 > Total online players  
->  
 
 ### Example
 
@@ -126,19 +125,17 @@ Get game achievement completion stats for a player.
 
 > **String `name`**  
 > Full name of the game  
->  
+>
 > **Integer `count`**  
 > Total number of achievements in the game  
->  
+>
 > **Object `achievements`**  
 > Achievement objects listed by internal achievement name  
 >> **Boolean `unlocked`**  
 >> Whether or not the achievement has been unlocked  
->  
+>
 >> **Integer `time`**  
 >> Time the achievement was unlocked, in seconds since the epoch.  
->  
->  
 
 ### Example
 
@@ -196,40 +193,37 @@ Retrieve detailed information about the stats and achievements for a game. Keep 
 
 > **String `name`**  
 > Full name of the game  
->  
+>
 > **Integer `statCount`**  
 > Total number of tracked stats in the game  
->  
+>
 > **Integer `achievementCount`**  
 > Total number of achievements in the game  
->  
+>
 > **Object `stats`**  
 > Stat objects listed by internal stat name  
 >> **String `displayName`**  
 >> String representation of the stat, is NOT guaranteed to be different from the internal api name  
->  
+>
 >> **Integer `default`**  
 >> The default value of the stat  
->  
->  
+>
 > **Object `achievements`**  
 > Achievement objects listed by internal achievement name  
 >> **String `displayName`**  
 >> String representation of the achievement, same as the name shown on individual achievement pages  
->  
+>
 >> **String `description`**  
 >> String description of the achievement, will be empty if the achievement is hidden. This often describes exactly how to get the achievement, which is why hidden achievements do not return this in the api.  
->  
+>
 >> **Boolean `hidden`**  
 >> Whether or not the achievement is a secret (hidden) achievement  
->  
+>
 >> **String `icon`**  
 >> The full url to the unlocked icon image  
->  
+>
 >> **String `iconLocked`**  
 >> The full url to the locked icon image, seems to be standard that this is just the unlocked version in gray-scale color  
->  
->  
 
 ### Example
 
@@ -285,6 +279,64 @@ This would display an object that looks a lot like this one:
             "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/264710/7e5b3420b69b9077e7d068dc6f9c646725577599.jpg",
             "iconLocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg"
         }
+    }
+}
+```
+
+## GetUserStatsForGame
+<sub>[[to top of page]](#ISteamUserStats)</sub>
+
+Get game stats for a user. These are internally defined by the game developer, and they are responsible for actually updating the stats. Also, Steam lags behind when stats are updated, so you simply can't rely on these stats updating in a timely manner. Trust me, I'm speaking from experience on this.
+
+Please know that certain games have a custom object structure defined, so you need to check these pages for the data point names, rather than what the Steam API says:
+
+* [Counter-Strike: Global Offensive](Stats-CSGO)
+### Syntax
+`getStats(steamID, appid)`
+### Parameters
+
+`steamID` *required*
+> Type: `String`  
+>  
+> Steam ID of the user, as a string
+
+`appid` *required*
+> Type: `Integer`  
+>  
+> Steam internal app id, can also be a string
+
+
+### Result
+
+> **String `name`**  
+> Full name of the game  
+>
+> **Integer `count`**  
+> Total number of stats returned, will likely be less than the number defined in the game schema  
+>
+> **Object `stats`**  
+> Stats listed by their original Web API name. **NOTICE!** Some games have custom object definitions, bulleted above.  
+
+### Example
+
+```javascript
+const api = require('steam-js-api')
+api.setKey('{{YOUR KEY}}')
+
+api.getStats('76561198099490962', 264710).then(result => {
+    console.log(result.data)
+}).catch(console.error)
+```
+
+This would display an object that looks a lot like this one:
+
+```json
+{
+    "name": "Subnautica",
+    "count": 2,
+    "stats": {
+        "s1_AllTimeDepth": 84,
+        "s2_HasTank": 1
     }
 }
 ```
