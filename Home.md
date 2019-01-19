@@ -20,6 +20,7 @@ Check out the supported interfaces by clicking the links below or on the side ba
 * [GetNumberOfCurrentPlayers](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetNumberOfCurrentPlayers)
 * [GetPlayerAchievements](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetPlayerAchievements)
 * [GetSchemaForGame](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetSchemaForGame)
+* [GetUserStatsForGame](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetUserStatsForGame)
 
 #### Special
 * [GetGroupInfo](https://github.com/almic/steam-js-api/wiki/Special#GetGroupInfo)
