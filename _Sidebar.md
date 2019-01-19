@@ -18,5 +18,6 @@
 **[> GetNumberOfCurrentPlayers](ISteamUserStats#GetNumberOfCurrentPlayers)**  
 **[> GetPlayerAchievements](ISteamUserStats#GetPlayerAchievements)**  
 **[> GetSchemaForGame](ISteamUserStats#GetSchemaForGame)**  
+**[> GetUserStatsForGame](ISteamUserStats#GetUserStatsForGame)** 
 ## [Special](Special)
 **[> GetGroupInfo](Special#GetGroupInfo)**  
