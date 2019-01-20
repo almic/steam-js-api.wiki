@@ -19,5 +19,9 @@
 **[> GetPlayerAchievements](ISteamUserStats#GetPlayerAchievements)**  
 **[> GetSchemaForGame](ISteamUserStats#GetSchemaForGame)**  
 **[> GetUserStatsForGame](ISteamUserStats#GetUserStatsForGame)** 
+## [IEconService](IEconService)
+**[> GetTradeHistory](IEconService#GetTradeHistory)**  
+## [ISteamEconomy](ISteamEconomy)
+**[> GetAssetClassInfo](ISteamEconomy#GetAssetClassInfo)**   
 ## [Special](Special)
 **[> GetGroupInfo](Special#GetGroupInfo)**  
