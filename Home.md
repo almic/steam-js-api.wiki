@@ -22,6 +22,12 @@ Check out the supported interfaces by clicking the links below or on the side ba
 * [GetSchemaForGame](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetSchemaForGame)
 * [GetUserStatsForGame](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetUserStatsForGame)
 
+#### IEconService
+* [GetTradeHistory](https://github.com/almic/steam-js-api/wiki/IEconService#GetTradeHistory)
+
+#### ISteamEconomy
+* [GetAssetClassInfo](https://github.com/almic/steam-js-api/wiki/ISteamEconomy#GetAssetClassInfo)
+
 #### Special
 * [GetGroupInfo](https://github.com/almic/steam-js-api/wiki/Special#GetGroupInfo)
 
