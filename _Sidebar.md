@@ -1,12 +1,12 @@
 ## [Home](Home)
 **[> Supported Interfaces](Home#Supported-Interfaces)**  
 **[> FAQ](Home#FAQ)**  
-## [IPlayerService](IPlayerServices)
-**[> GetBadges](IPlayerServices#GetBadges)**  
-**[> GetCommunityBadgeProgress](IPlayerServices#GetCommunityBadgeProgress)**  
-**[> GetOwnedGames](IPlayerServices#GetOwnedGames)**  
-**[> GetRecentlyPlayedGames](IPlayerServices#GetRecentlyPlayedGames)**  
-**[> GetSteamLevel](IPlayerServices#GetSteamLevel)**  
+## [IPlayerService](IPlayerService)
+**[> GetBadges](IPlayerService#GetBadges)**  
+**[> GetCommunityBadgeProgress](IPlayerService#GetCommunityBadgeProgress)**  
+**[> GetOwnedGames](IPlayerService#GetOwnedGames)**  
+**[> GetRecentlyPlayedGames](IPlayerService#GetRecentlyPlayedGames)**  
+**[> GetSteamLevel](IPlayerService#GetSteamLevel)**  
 ## [ISteamUser](ISteamUser)
 **[> GetFriendList](ISteamUser#GetFriendList)**  
 **[> GetPlayerBans](ISteamUser#GetPlayerBans)**  
