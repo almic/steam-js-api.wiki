@@ -27,3 +27,6 @@
 **[> GetAssetPrices](ISteamEconomy#GetAssetPrices)**   
 ## [Special](Special)
 **[> GetGroupInfo](Special#GetGroupInfo)**  
+## [CSGO](CSGO)
+**[> GetGameMapsPlaytime](CSGO#GetGameMapsPlaytime)**  
+**[> GetGameServersStatus](CSGO#GetGameServersStatus)**  
