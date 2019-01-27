@@ -21,7 +21,9 @@
 **[> GetUserStatsForGame](ISteamUserStats#GetUserStatsForGame)** 
 ## [IEconService](IEconService)
 **[> GetTradeHistory](IEconService#GetTradeHistory)**  
+**[> GetTradeStatus](IEconService#GetTradeStatus)**  
 ## [ISteamEconomy](ISteamEconomy)
-**[> GetAssetClassInfo](ISteamEconomy#GetAssetClassInfo)**   
+**[> GetAssetClassInfo](ISteamEconomy#GetAssetClassInfo)**  
+**[> GetAssetPrices](ISteamEconomy#GetAssetPrices)**   
 ## [Special](Special)
 **[> GetGroupInfo](Special#GetGroupInfo)**  
