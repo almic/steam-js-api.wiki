@@ -33,6 +33,10 @@ Check out the supported interfaces by clicking the links below or on the side ba
 #### Special
 * [GetGroupInfo](https://github.com/almic/steam-js-api/wiki/Special#GetGroupInfo)
 
+#### CSGO
+* [GetGameMapsPlaytime](https://github.com/almic/steam-js-api/wiki/CSGO#GetGameMapsPlaytime)
+* [GetGameServersStatus](https://github.com/almic/steam-js-api/wiki/CSGO#GetGameServersStatus)
+
 ## FAQ
 
 ### Unsupported Interfaces?
