@@ -1,12 +1,18 @@
 ## [Home](Home)
 **[> Supported Interfaces](Home#Supported-Interfaces)**  
 **[> FAQ](Home#FAQ)**  
+## [IEconService](IEconService)
+**[> GetTradeHistory](IEconService#GetTradeHistory)**  
+**[> GetTradeStatus](IEconService#GetTradeStatus)**  
 ## [IPlayerService](IPlayerService)
 **[> GetBadges](IPlayerService#GetBadges)**  
 **[> GetCommunityBadgeProgress](IPlayerService#GetCommunityBadgeProgress)**  
 **[> GetOwnedGames](IPlayerService#GetOwnedGames)**  
 **[> GetRecentlyPlayedGames](IPlayerService#GetRecentlyPlayedGames)**  
 **[> GetSteamLevel](IPlayerService#GetSteamLevel)**  
+## [ISteamEconomy](ISteamEconomy)
+**[> GetAssetClassInfo](ISteamEconomy#GetAssetClassInfo)**  
+**[> GetAssetPrices](ISteamEconomy#GetAssetPrices)**  
 ## [ISteamUser](ISteamUser)
 **[> GetFriendList](ISteamUser#GetFriendList)**  
 **[> GetPlayerBans](ISteamUser#GetPlayerBans)**  
@@ -18,15 +24,11 @@
 **[> GetNumberOfCurrentPlayers](ISteamUserStats#GetNumberOfCurrentPlayers)**  
 **[> GetPlayerAchievements](ISteamUserStats#GetPlayerAchievements)**  
 **[> GetSchemaForGame](ISteamUserStats#GetSchemaForGame)**  
-**[> GetUserStatsForGame](ISteamUserStats#GetUserStatsForGame)** 
-## [IEconService](IEconService)
-**[> GetTradeHistory](IEconService#GetTradeHistory)**  
-**[> GetTradeStatus](IEconService#GetTradeStatus)**  
-## [ISteamEconomy](ISteamEconomy)
-**[> GetAssetClassInfo](ISteamEconomy#GetAssetClassInfo)**  
-**[> GetAssetPrices](ISteamEconomy#GetAssetPrices)**   
+**[> GetUserStatsForGame](ISteamUserStats#GetUserStatsForGame)**  
 ## [Special](Special)
 **[> GetGroupInfo](Special#GetGroupInfo)**  
 ## [CSGO](CSGO)
 **[> GetGameMapsPlaytime](CSGO#GetGameMapsPlaytime)**  
 **[> GetGameServersStatus](CSGO#GetGameServersStatus)**  
+## Stats
+**[> Stats-CSGO](Stats-CSGO)**
