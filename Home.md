@@ -1,41 +1,44 @@
 Check out the supported interfaces by clicking the links below or on the side bar.
 
 ## Supported Interfaces
-#### IPlayerService
+#### [IEconService](https://github.com/almic/steam-js-api/wiki/IEconService)
+* [GetTradeHistory](https://github.com/almic/steam-js-api/wiki/IEconService#GetTradeHistory)
+* [GetTradeStatus](https://github.com/almic/steam-js-api/wiki/IEconService#GetTradeStatus)
+
+#### [IPlayerService](https://github.com/almic/steam-js-api/wiki/IPlayerService)
 * [GetBadges](https://github.com/almic/steam-js-api/wiki/IPlayerService#GetBadges)
 * [GetCommunityBadgeProgress](https://github.com/almic/steam-js-api/wiki/IPlayerService#GetCommunityBadgeProgress)
 * [GetOwnedGames](https://github.com/almic/steam-js-api/wiki/IPlayerService#GetOwnedGames)
 * [GetRecentlyPlayedGames](https://github.com/almic/steam-js-api/wiki/IPlayerService#GetRecentlyPlayedGames)
 * [GetSteamLevel](https://github.com/almic/steam-js-api/wiki/IPlayerService#GetSteamLevel)
 
-#### ISteamUser
+#### [ISteamEconomy](https://github.com/almic/steam-js-api/wiki/ISteamEconomy)
+* [GetAssetClassInfo](https://github.com/almic/steam-js-api/wiki/ISteamEconomy#GetAssetClassInfo)
+* [GetAssetPrices](https://github.com/almic/steam-js-api/wiki/ISteamEconomy#GetAssetPrices)
+
+#### [ISteamUser](https://github.com/almic/steam-js-api/wiki/ISteamUser)
 * [GetFriendList](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetFriendList)
 * [GetPlayerBans](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetPlayerBans)
 * [GetPlayerSummaries](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetPlayerSummaries)
 * [GetUserGroupList](https://github.com/almic/steam-js-api/wiki/ISteamUser#GetUserGroupList)
 * [ResolveVanityURL](https://github.com/almic/steam-js-api/wiki/ISteamUser#ResolveVanityURL)
 
-#### ISteamUserStats
+#### [ISteamUserStats](https://github.com/almic/steam-js-api/wiki/ISteamUserStats)
 * [GetGlobalAchievement...](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetGlobalAchievementPercentagesForApp)
 * [GetNumberOfCurrentPlayers](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetNumberOfCurrentPlayers)
 * [GetPlayerAchievements](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetPlayerAchievements)
 * [GetSchemaForGame](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetSchemaForGame)
 * [GetUserStatsForGame](https://github.com/almic/steam-js-api/wiki/ISteamUserStats#GetUserStatsForGame)
 
-#### IEconService
-* [GetTradeHistory](https://github.com/almic/steam-js-api/wiki/IEconService#GetTradeHistory)
-* [GetTradeStatus](https://github.com/almic/steam-js-api/wiki/IEconService#GetTradeStatus)
-
-#### ISteamEconomy
-* [GetAssetClassInfo](https://github.com/almic/steam-js-api/wiki/ISteamEconomy#GetAssetClassInfo)
-* [GetAssetPrices](https://github.com/almic/steam-js-api/wiki/ISteamEconomy#GetAssetPrices)
-
-#### Special
+#### [Special](https://github.com/almic/steam-js-api/wiki/Special)
 * [GetGroupInfo](https://github.com/almic/steam-js-api/wiki/Special#GetGroupInfo)
 
-#### CSGO
+#### [CSGO](https://github.com/almic/steam-js-api/wiki/CSGO)
 * [GetGameMapsPlaytime](https://github.com/almic/steam-js-api/wiki/CSGO#GetGameMapsPlaytime)
 * [GetGameServersStatus](https://github.com/almic/steam-js-api/wiki/CSGO#GetGameServersStatus)
+
+#### Stats
+* [CSGO](https://github.com/almic/steam-js-api/wiki/Stats-CSGO)
 
 ## FAQ
 
